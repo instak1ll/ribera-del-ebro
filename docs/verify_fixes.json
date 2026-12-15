@@ -1,0 +1,375 @@
+{
+  "ok": true,
+  "pass": "FIXES 2026-12-15",
+  "checks": [
+    {
+      "name": "Studio Lada: model, 15 cars, colours and moving parts",
+      "ok": true,
+      "detail": {
+        "exists": true,
+        "parts": [
+          "pd-l",
+          "pd-r",
+          "pt-l",
+          "pt-r",
+          "hood",
+          "trunk"
+        ],
+        "wheels": 4,
+        "collider": [
+          5.25,
+          -18.5,
+          9.55,
+          -16.7
+        ],
+        "paint": "4a7a52",
+        "engine": false
+      }
+    },
+    {
+      "name": "Roof: the wall that blocked the west side is gone and access is open",
+      "ok": true,
+      "detail": {
+        "old": false,
+        "new": true,
+        "door": true
+      }
+    },
+    {
+      "name": "Map: invisible walls at ±80 and ramp railings",
+      "ok": true,
+      "detail": {
+        "boundary": 4,
+        "rails": 2,
+        "farRoadTop": -0.008,
+        "grassTop": -0.035,
+        "grassBottom": -0.07
+      }
+    },
+    {
+      "name": "Ground: far road separated from grass, no coplanarity",
+      "ok": true,
+      "detail": {
+        "farRoadTop": -0.008,
+        "grassTop": -0.035
+      }
+    },
+    {
+      "name": "Stable LOD: hysteresis, shadowless leaves and opaque billboard",
+      "ok": true,
+      "detail": {
+        "hysteresis": true,
+        "leafCast": true,
+        "billOpaque": true
+      }
+    },
+    {
+      "name": "PASS 5 alive",
+      "ok": true,
+      "detail": {
+        "ready": true,
+        "dust": 1400,
+        "steam": 430,
+        "fog": true,
+        "god": true,
+        "sky": true
+      }
+    },
+    {
+      "name": "no console errors or pageerror",
+      "ok": true,
+      "detail": {
+        "console": 0,
+        "page": 0
+      }
+    },
+    {
+      "name": "FPS sufficient at 17:00 and 13:00",
+      "ok": true,
+      "detail": {
+        "fps17": 40.5,
+        "fps13": 41.4
+      }
+    },
+    {
+      "name": "Lada: enter, open doors, hood and trunk, drive and exit",
+      "ok": true,
+      "detail": {
+        "p0": {
+          "label": "Entrar en el Lada",
+          "display": "flex",
+          "near": true
+        },
+        "p1": {
+          "active": true,
+          "on": true,
+          "door": true,
+          "cam": [
+            7.1,
+            1.13,
+            -17.93
+          ]
+        },
+        "p2": {
+          "pd-l": {
+            "open": true,
+            "cur": 1.08
+          },
+          "pd-r": {
+            "open": true,
+            "cur": 1.08
+          },
+          "pt-l": {
+            "open": true,
+            "cur": 1.08
+          },
+          "pt-r": {
+            "open": true,
+            "cur": 1.08
+          },
+          "hood": {
+            "open": true,
+            "cur": 0.96
+          },
+          "trunk": {
+            "open": true,
+            "cur": 0.87
+          }
+        },
+        "p3": {
+          "drive": {
+            "x": 15.06,
+            "z": -17.6,
+            "speed": 3.43
+          },
+          "wheel": 23,
+          "hit": [
+            15.06,
+            0.85,
+            -17.6
+          ],
+          "car": [
+            15.06,
+            0,
+            -17.6
+          ],
+          "off": [
+            7.66,
+            0,
+            0
+          ]
+        },
+        "p4": {
+          "active": false,
+          "sideDist": 1.45,
+          "hit": [
+            16.67,
+            0.85,
+            -17.6
+          ]
+        },
+        "p5": {
+          "active": true,
+          "label": "Salir del Lada"
+        }
+      }
+    },
+    {
+      "name": "Lada: hitbox and smoke follow the car",
+      "ok": true,
+      "detail": {
+        "hit": [
+          15.06,
+          0.85,
+          -17.6
+        ],
+        "car": [
+          15.06,
+          0,
+          -17.6
+        ],
+        "off": [
+          7.66,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Roof: walking west from the door is no longer blocked",
+      "ok": true,
+      "detail": [
+        6.4,
+        22.4,
+        6.4
+      ]
+    },
+    {
+      "name": "Map: collides with the invisible wall and the ramp railing",
+      "ok": true,
+      "detail": {
+        "wallPos": [
+          79.7,
+          0,
+          0
+        ],
+        "railPos": [
+          -20,
+          0,
+          3.35
+        ]
+      }
+    },
+    {
+      "name": "no final GL error",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "screenshots generated",
+      "ok": true,
+      "detail": [
+        {
+          "name": "FIX-02-lada-prompt",
+          "bytes": 925642
+        },
+        {
+          "name": "FIX-03-lada-interior",
+          "bytes": 940420
+        },
+        {
+          "name": "FIX-05-lada-conduciendo",
+          "bytes": 889396
+        },
+        {
+          "name": "FIX-04-lada-abierto",
+          "bytes": 1465145
+        },
+        {
+          "name": "FIX-01-azotea-libre",
+          "bytes": 940125
+        },
+        {
+          "name": "FIX-06-barandillas-rampa",
+          "bytes": 1087557
+        },
+        {
+          "name": "FIX-07-carretera-lejana",
+          "bytes": 941407
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "htmlBytes": 2071731,
+    "htmlSha256": "15f6c7f7a855e2730d5b0ec5ca5272defea6146c2cd0c732d436306c0dfcf85e",
+    "bootMs": 4561,
+    "meta": {
+      "hero": {
+        "exists": true,
+        "parts": [
+          "pd-l",
+          "pd-r",
+          "pt-l",
+          "pt-r",
+          "hood",
+          "trunk"
+        ],
+        "wheels": 4,
+        "collider": [
+          5.25,
+          -18.5,
+          9.55,
+          -16.7
+        ],
+        "paint": "4a7a52",
+        "engine": false
+      },
+      "cars": {
+        "count": 15,
+        "model": "Lada 2106 procedural",
+        "distinct": 11,
+        "meta": 15
+      },
+      "roof": {
+        "old": false,
+        "new": true,
+        "door": true
+      },
+      "map": {
+        "boundary": 4,
+        "rails": 2,
+        "farRoadTop": -0.008,
+        "grassTop": -0.035,
+        "grassBottom": -0.07
+      },
+      "lod": {
+        "hysteresis": true,
+        "leafCast": true,
+        "billOpaque": true
+      },
+      "pass5": {
+        "ready": true,
+        "dust": 1400,
+        "steam": 430,
+        "fog": true,
+        "god": true,
+        "sky": true
+      },
+      "renderer": {
+        "textures": 259,
+        "geometries": 878
+      }
+    },
+    "fps17": {
+      "fps": 40.5,
+      "frames": 163,
+      "ms": 4021
+    },
+    "fps13": {
+      "fps": 41.4,
+      "frames": 167,
+      "ms": 4031
+    },
+    "rendererFinal": {
+      "textures": 262,
+      "geometries": 889
+    },
+    "glError": 0,
+    "summary": "14/14",
+    "warnings": 0
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "warnings": [],
+  "screenshots": [
+    {
+      "name": "FIX-02-lada-prompt",
+      "bytes": 925642
+    },
+    {
+      "name": "FIX-03-lada-interior",
+      "bytes": 940420
+    },
+    {
+      "name": "FIX-05-lada-conduciendo",
+      "bytes": 889396
+    },
+    {
+      "name": "FIX-04-lada-abierto",
+      "bytes": 1465145
+    },
+    {
+      "name": "FIX-01-azotea-libre",
+      "bytes": 940125
+    },
+    {
+      "name": "FIX-06-barandillas-rampa",
+      "bytes": 1087557
+    },
+    {
+      "name": "FIX-07-carretera-lejana",
+      "bytes": 941407
+    }
+  ]
+}
